@@ -2,7 +2,7 @@
 
 **Muslim Kids Bedtime Duas & Stories** (Android)
 
-Last updated: 12 November 2026
+Last updated: 2 December 2026
 
 This app is made for families to use at bedtime. It is built to need nothing from you:
 there is no account, no sign-in, no advertising and no tracking of any kind.
@@ -20,12 +20,15 @@ So that you can carry on where you left off, the app remembers a few things on t
 
 - which dua card you were last on;
 - which story series and story you last opened, and how many seconds into a narration you had reached;
-- your chosen playback speed.
+- the stories you have marked with a heart;
+- your chosen playback speed, text size, and whether the screen stays on while the duas play;
+- a copy of each story narration you have played, so that it plays again without internet.
 
 This is stored by the app on your own phone and is never uploaded anywhere. We cannot see it.
-You can erase all of it at any time by clearing the app's storage
-(**Settings → Apps → Muslim Kids Bedtime Duas & Stories → Storage → Clear data**) or by
-uninstalling the app.
+You can remove the saved narrations from the app's own Settings
+(**Narrations kept on this phone → Remove**), and erase everything at any time by clearing the
+app's storage (**Settings → Apps → Muslim Kids Bedtime Duas & Stories → Storage → Clear data**)
+or by uninstalling the app.
 
 ## When the app uses the internet
 
@@ -34,12 +37,15 @@ inside the app. That part works with no internet connection at all, including in
 
 The app connects to the internet in only two situations:
 
-1. **When you play a story narration.** The narrations are not stored inside the app; they are
-   streamed from the Internet Archive (`archive.org`), where the publisher hosts them. When a
-   narration plays, your device asks `archive.org` for that audio file, so the Internet Archive
-   receives your device's IP address, which file was requested, and the usual technical details
-   any website receives. We receive nothing. The Internet Archive's own privacy policy applies to
-   that request: https://archive.org/about/terms.php
+1. **When you play a story narration for the first time.** The narrations are not included in
+   the app; the publisher hosts them at the Internet Archive (`archive.org`). The first time a
+   narration plays, your device downloads that audio file from `archive.org` and keeps a copy on
+   the phone, so it plays from the phone without connecting after that. While the sleep timer is
+   running, the app also downloads the next story in the series ahead of time, so it can follow on
+   even if the connection drops. Each download means the Internet Archive receives your device's
+   IP address, which file was requested, and the usual technical details any website receives.
+   We receive nothing. The Internet Archive's own privacy policy applies to those requests:
+   https://archive.org/about/terms.php
 2. **If you tap the source link at the end of a story.** Each story card ends with a link to the
    page it came from on `uswatulmuslimah.co.za`. Nothing is loaded from that website unless you
    tap the link, and tapping it opens your phone's normal web browser, where that website's own
